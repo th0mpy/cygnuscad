@@ -40,7 +40,7 @@ pub fn show() {
     version.setSelectable(true);
     let maker = ui::label(&tr("By %1").replace("%1", MAKER));
     let from = ui::note("Solid models from code. Based on OpenSCAD by Marius Kintel, Claire Xenia Wolf and many others, and written anew in Rust for the Mac. This is not the official OpenSCAD.");
-    let free = ui::note("Free software under the GNU General Public License, version 3. It comes without any warranty.");
+    let free = ui::note("The source code is under the GNU General Public License, version 3 or later. It comes without any warranty.");
     free.setTextColor(Some(&look::soft()));
     free.setFont(Some(&ui::interface_font(-2.0, false)));
     for t in [&from, &free] {

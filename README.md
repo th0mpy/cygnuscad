@@ -49,4 +49,4 @@ The second one needs the source of OpenSCAD.
 
 Cygnus CAD is based on [OpenSCAD](https://openscad.org) by Marius Kintel, Claire Xenia Wolf and many others, and written anew in Rust since December 2026. It is not the official OpenSCAD, and is not made or endorsed by that project. Everybody whose work is in it is named in [Credits.txt](resources/Credits.txt).
 
-It is free software under the GNU General Public License, version 3 or later; see [LICENSE](LICENSE). OpenSCAD itself is under version 2 or later; its terms are in [COPYING](COPYING). It comes without any warranty.
+The source code is under the GNU General Public License, version 3 or later; see [LICENSE](LICENSE). OpenSCAD itself is under version 2 or later; its terms are in [COPYING](COPYING). It comes without any warranty.
