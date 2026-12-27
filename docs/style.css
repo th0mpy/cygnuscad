@@ -1,0 +1,98 @@
+/* Cygnus CAD: one night palette, taken from the logo and the app. */
+:root {
+  color-scheme: dark;
+  --night: #070914; --panel: #141826; --ink: #eef3ff; --soft: #b3bed6;
+  --ice: #a9c8ff; --cut: #dc6432; --line: #2a3148;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--night); color: var(--ink); overflow-x: clip;
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--ice); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--ice); outline-offset: 3px; border-radius: 4px; }
+code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+h1, h2 { text-wrap: balance; line-height: 1.08; letter-spacing: -.02em; margin: 0; }
+h1 { font-size: clamp(36px, 5.4vw, 64px); font-weight: 700; }
+h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; }
+p { margin: 18px 0 0; max-width: 60ch; text-wrap: pretty; }
+section p, dd, details p { color: var(--soft); }
+
+.wrap { width: min(1200px, 100% - max(10vw, 36px)); margin-inline: auto; }
+section { position: relative; padding-block: clamp(56px, 8vw, 112px); }
+
+.hero { position: relative; overflow: clip; isolation: isolate; padding-bottom: clamp(150px, 21vw, 300px); }
+.sky { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1;
+  mask-image: linear-gradient(#000 70%, transparent); -webkit-mask-image: linear-gradient(#000 70%, transparent); }
+.swan { position: absolute; z-index: -1; top: 64px; right: max(1vw, 50vw - 640px); width: min(50vw, 680px); }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 20px; padding-block: 16px; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; }
+nav a:hover { color: var(--ice); }
+nav span a { margin-left: 26px; }
+.brand { gap: 10px; font-weight: 650; }
+.intro { padding-top: clamp(40px, 7vw, 100px); }
+.intro h1 { max-width: 8.6em; }
+.intro p { font-size: clamp(17px, 1.6vw, 20px); max-width: 27em; }
+.cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
+.cta a { min-height: 44px; display: inline-flex; align-items: center; }
+.soon { background: var(--ice); color: #0a1330; border-radius: 12px; padding: 11px 20px; font-weight: 650; }
+
+.shot { margin-block: clamp(-250px, -17vw, -120px) 0; position: relative; }
+.shot img { border-radius: clamp(8px, 1.2vw, 16px); box-shadow: 0 0 0 1px #39415c, 0 40px 90px #000c; }
+
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 88px); align-items: center; }
+.split > img { border-radius: 16px; width: 100%; }
+.split figure { margin: 0; }
+.split figure img { border-radius: 16px; width: 100%; }
+figcaption { margin-top: 12px; font-size: 15px; color: var(--soft); }
+#about { padding-top: 0; }
+#about b { color: var(--ink); }
+.try { margin-top: 28px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+pre { margin: 0 0 16px; overflow-x: auto; font-size: 16px; line-height: 1.7; }
+pre i { color: #8f9ab4; font-style: normal; }
+pre b { color: #ffa878; }
+label { font-size: 15px; color: var(--soft); }
+input[type=range] { appearance: none; -webkit-appearance: none; width: 100%; height: 44px; margin: 0; background: none; cursor: pointer; }
+input[type=range]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: #56617f; }
+input[type=range]::-moz-range-track { height: 6px; border-radius: 3px; background: #56617f; }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -11px; border-radius: 50%; background: #fff; }
+input[type=range]::-moz-range-thumb { width: 28px; height: 28px; border: 0; border-radius: 50%; background: #fff; }
+
+/* The color the app gives to cut faces. */
+.cut { background: var(--cut); color: #160802; }
+.cut p { color: #160802; font-size: 18px; }
+.sheet { max-width: 520px; justify-self: end; box-shadow: 0 0 0 1px #4a443e; }
+
+dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px clamp(24px, 4vw, 56px); margin: 40px 0 0; }
+dt { font-weight: 650; font-size: 19px; }
+dd { margin: 6px 0 0; }
+
+.files { background: var(--ice); color: #0a1330; }
+.files p { color: #1b2a55; }
+.files .num { color: #0a1330; font-size: clamp(38px, 5.4vw, 68px); font-weight: 750; letter-spacing: -.03em; line-height: 1; margin: 0; }
+
+details { border-top: 1px solid var(--line); }
+details:first-of-type { margin-top: 32px; }
+details:last-of-type { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; font-weight: 600; font-size: 19px; padding-block: 16px; }
+details p { margin: 0 0 20px; }
+
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; padding-block: 8px 48px; font-size: 15px; color: var(--soft); }
+
+@media (max-width: 760px) {
+  .split { grid-template-columns: minmax(0, 1fr); }
+  .sheet { justify-self: start; }
+  .swan { width: 58vw; right: -16vw; top: 56px; opacity: .5; }
+  dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  nav span { display: none; }
+  .hero { padding-bottom: 150px; }
+  .swan { width: 80vw; right: -34vw; top: 20px; opacity: .4; }
+  dl { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  /* On a phone the window is cropped to the model. */
+  .shot img { aspect-ratio: 1; object-fit: cover; object-position: 52% 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
