@@ -15,7 +15,7 @@ a { color: var(--ice); text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid var(--ice); outline-offset: 3px; border-radius: 4px; }
 code, pre { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
 h1, h2, h3 { text-wrap: balance; line-height: 1.08; letter-spacing: -.02em; margin: 0; }
-h1 { font-size: clamp(36px, 5.4vw, 64px); font-weight: 700; }
+h1 { font-size: clamp(36px, 4.6vw, 58px); font-weight: 700; }
 h2 { font-size: clamp(28px, 3.4vw, 42px); font-weight: 700; }
 p { margin: 18px 0 0; max-width: 60ch; text-wrap: pretty; }
 section p, dd, details p { color: var(--soft); }
@@ -27,14 +27,14 @@ figure { margin: 0; }
 .hero { position: relative; overflow: clip; isolation: isolate; padding-bottom: clamp(150px, 21vw, 300px); }
 .sky { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1;
   mask-image: linear-gradient(#000 70%, transparent); -webkit-mask-image: linear-gradient(#000 70%, transparent); }
-.swan { position: absolute; z-index: -1; top: 64px; right: max(1vw, 50vw - 640px); width: min(50vw, 680px); }
+.swan { position: absolute; z-index: -1; top: 52px; right: max(1vw, 50vw - 620px); width: min(42vw, 540px); }
 nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 20px; padding-block: 16px; }
 nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; }
 nav a:hover { color: var(--ice); }
 nav span a { margin-left: 26px; }
 .brand { gap: 10px; font-weight: 650; }
-.intro { padding-top: clamp(40px, 7vw, 100px); }
-.intro h1 { max-width: 8.6em; }
+.intro { padding-top: clamp(32px, 4vw, 52px); }
+.intro h1 { max-width: 11.8em; }
 .intro p { font-size: clamp(17px, 1.6vw, 20px); max-width: 27em; }
 .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 .cta a { min-height: 44px; display: inline-flex; align-items: center; }
