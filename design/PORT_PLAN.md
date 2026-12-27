@@ -5,7 +5,7 @@ language and the library behaviour largely unchanged.
 
 Reference source: `openscad-master` as downloaded from GitHub (about 90,000
 lines of C++ excluding vendored code). The port is a derivative work, so it
-keeps the original's licence, GPL-2.0-or-later (see `COPYING`).
+is under GPL-3.0-or-later (see `LICENSE`), which the original's GPL-2.0-or-later allows (see `COPYING`).
 
 ## How we know it is right
 
@@ -219,6 +219,6 @@ others without a warning needs an Apple developer account.
 | Fonts | `harfrust`, a Rust port of HarfBuzz, shapes the text, and its font reader gives the outlines. Finding fonts is our own code. Lengths are rounded where FreeType rounds them. |
 | SVG import | Our own reader on top of the `quick-xml` parser. It never opens files or addresses named in a drawing. |
 | Bundled fonts | `fonts/` holds the original's Liberation fonts (SIL Open Font License). The program looks for that folder in the application, the installation or the project. |
-| Licence of the program | `manifold-rust` is under Apache-2.0, which is compatible with GPL version 3 but not 2. Our source stays GPL-2.0-or-later; the built program is distributed under GPL version 3, which "or later" allows. |
+| Licence of the program | `manifold-rust` is under Apache-2.0, which is compatible with GPL version 3 but not 2. Our source and the built program are under GPL-3.0-or-later, which OpenSCAD's "version 2 or later" allows. |
 
 Since 2026-12-26 the interface follows its own plan, [ux/UX_PLAN.md](ux/UX_PLAN.md), and differs from the original on purpose.

@@ -5,7 +5,7 @@ members = ["crates/cygnus-core", "crates/cygnus-fonts", "crates/cygnus-geometry"
 [workspace.package]
 version = "0.1.0"
 edition = "2021"
-license = "GPL-2.0-or-later"
+license = "GPL-3.0-or-later"
 
 [profile.release]
 debug = 1
