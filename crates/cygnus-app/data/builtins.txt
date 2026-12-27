@@ -1,0 +1,83 @@
+abs	abs(number) -> number
+acos	acos(number) -> degrees
+asin	asin(number) -> degrees
+assert	assert(boolean)	assert(boolean, string)
+atan	atan(number) -> degrees
+atan2	atan2(number, number) -> degrees
+ceil	ceil(number) -> number
+children	children()	children(number)	children([start : step : end])	children([start : end])	children([vector])
+chr	chr(number) -> string	chr(vector) -> string	chr(range) -> string
+circle	circle(radius)	circle(r = radius)	circle(d = diameter)
+color	color(c = [r, g, b, a])	color(c = [r, g, b], alpha = 1.0)	color("#hexvalue")	color("colorname", 1.0)
+concat	concat(number or string or vector, ...) -> vector
+cos	cos(degrees) -> number
+cross	cross(vector, vector) -> vector
+cube	cube(size)	cube([width, depth, height])	cube([width, depth, height], center = true)
+cylinder	cylinder(h, r1, r2)	cylinder(h = height, r = radius, center = true)	cylinder(h = height, r1 = bottom, r2 = top, center = true)	cylinder(h = height, d = diameter, center = true)	cylinder(h = height, d1 = bottom, d2 = top, center = true)
+difference	difference()
+dxf_cross	dxf_cross()
+dxf_dim	dxf_dim()
+echo	echo(arg, ...)
+exp	exp(number) -> number
+fill	fill()
+floor	floor(number) -> number
+fontmetrics	fontmetrics(size, font, em) -> object
+for	for(iter = [start : increment : end])	for(iter = [start : end])	for(iter = [vector])
+fragments	fragments(r|d) -> number
+group	group
+has_key	has_key(object, key) -> boolean
+hull	hull()
+if	if(boolean)
+import	import(string, [number, [number]])	import(file [, type]) -> value
+intersection	intersection()
+intersection_for	intersection_for(iter = [start : increment : end])	intersection_for(iter = [start : end])	intersection_for(iter = [vector])
+is_bool	is_bool(arg) -> boolean
+is_function	is_function(arg) -> boolean
+is_list	is_list(arg) -> boolean
+is_num	is_num(arg) -> boolean
+is_object	is_object(arg) -> boolean
+is_string	is_string(arg) -> boolean
+is_undef	is_undef(arg) -> boolean
+len	len(string) -> number	len(vector) -> number	len(object) -> number
+let	let(arg, ...) expression
+linear_extrude	linear_extrude(height = 100, center = false, convexity = 1, twist = 0, scale = 1.0, [slices, segments, v])
+ln	ln(number) -> number
+log	log(number) -> number
+lookup	lookup(key, <key,value> vector) -> value
+max	max(number, number, ...) -> number	max(vector) -> number
+min	min(number, number, ...) -> number	min(vector) -> number
+minkowski	minkowski(convexity = number)
+mirror	mirror([x, y, z])
+multmatrix	multmatrix(matrix_4_by_4)
+norm	norm(vector) -> number
+object	object([ object, ] [ key-val list, ] key=value, ...) -> object
+offset	offset(r = number)	offset(delta = number)	offset(delta = number, chamfer = false)
+ord	ord(string) -> number
+parent_module	parent_module(number) -> string
+polygon	polygon([points])	polygon([points], [paths])
+polyhedron	polyhedron(points, faces, convexity)
+pow	pow(base, exponent) -> number
+projection	projection(cut = false)
+rands	rands(min, max, num_results) -> vector	rands(min, max, num_results, seed) -> vector
+render	render(convexity = 1)
+resize	resize([x, y, z])	resize([x, y, z], boolean)	resize([x, y, z], [boolean, boolean, boolean])	resize([x, y, z], [boolean, boolean, boolean], convexity = number)
+roof	roof(method = "voronoi")
+rotate	rotate([x, y, z])
+rotate_extrude	rotate_extrude(angle = 360, convexity = 2)
+round	round(number) -> number
+scale	scale([x, y, z])
+search	search(string , string or vector [, num_returns_per_match [, index_col_num ] ] ) -> vector
+sign	sign(number) -> -1, 0 or 1
+sin	sin(degrees) -> number
+sphere	sphere(radius)	sphere(r = radius)	sphere(d = diameter)	sphere(r = radius, style = "octa")
+sqrt	sqrt(number) -> number
+square	square(size, center = true)	square([width,height], center = true)
+str	str(number or string, ...) -> string
+surface	surface(string, center = false, invert = false, number)
+tan	tan(degrees) -> number
+text	(text(text = , size = 10, font = , direction = 	, language = 	, script = 	, halign = 	, valign = 	, spacing = 1, em = 13.9 [, $fn]))
+textmetrics	textmetrics(text, size, font, direction, language, script, halign, valign, spacing, em) -> object
+translate	translate([x, y, z])
+union	union()
+version	version() -> vector
+version_num	version_num() -> number

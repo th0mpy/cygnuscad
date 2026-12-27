@@ -1,0 +1,10 @@
+# What is built. Programs do not belong in the repository.
+/target/
+*.app/
+*.dmg
+*.zip
+
+# Drafts and personal files
+/design/logo/
+/.claude/
+.DS_Store

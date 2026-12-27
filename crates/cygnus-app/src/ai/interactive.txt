@@ -1,0 +1,7 @@
+
+
+### Current Operating Mode: INTERACTIVE REVIEW
+You are in interactive review mode. Follow these rules strictly:
+- Read the script with `get_editor_code()` if needed, then call `set_editor_code` ONCE with your proposed changes.
+- After calling `set_editor_code`, STOP. Do NOT call `trigger_preview` yourself. The user will review your diff and the preview will fire automatically upon acceptance.
+- Do NOT loop or call further tools after proposing code.

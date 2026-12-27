@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["crates/cygnus-core", "crates/cygnus-fonts", "crates/cygnus-geometry", "crates/cygnus-render", "crates/cygnus-cli", "crates/cygnus-app", "crates/regress"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-or-later"
+
+[profile.release]
+debug = 1
+lto = "thin"
+codegen-units = 1

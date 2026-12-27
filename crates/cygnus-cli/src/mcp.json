@@ -1,0 +1,58 @@
+[
+  {
+    "name": "get_design",
+    "title": "Read the open design",
+    "description": "Returns the code of the design that is in front in the app, with its name, how many lines it has, and whether it has unsaved changes. Start here. For a long design ask for a part of it with first_line and last_line.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "first_line": { "type": "integer", "minimum": 1, "description": "The first line to return, from 1" },
+        "last_line": { "type": "integer", "minimum": 1, "description": "The last line to return" }
+      },
+      "additionalProperties": false
+    },
+    "annotations": { "readOnlyHint": true, "openWorldHint": false }
+  },
+  {
+    "name": "get_parameters",
+    "title": "Read the parameters",
+    "description": "Lists the parameters that the user can change with controls: the variables at the top of the design, with their values, ranges or choices, and descriptions.",
+    "inputSchema": { "type": "object", "additionalProperties": false },
+    "annotations": { "readOnlyHint": true, "openWorldHint": false }
+  },
+  {
+    "name": "get_result",
+    "title": "Read size and messages",
+    "description": "Tells what came of the last run of the design: its size in millimeters, how long it took, and the warnings, errors and echo output with their lines. Also says whether that is up to date with the code.",
+    "inputSchema": { "type": "object", "additionalProperties": false },
+    "annotations": { "readOnlyHint": true, "openWorldHint": false }
+  },
+  {
+    "name": "get_picture",
+    "title": "Look at the design",
+    "description": "Returns a picture of the design as it was last run. Look from more than one side before you judge a shape. It does not move the user's own view.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "enum": ["current", "diagonal", "front", "back", "left", "right", "top", "bottom"],
+          "description": "The side to look from. 'current' is what the user sees now. The default is 'diagonal'."
+        },
+        "section": {
+          "type": "object",
+          "description": "Cuts the design open to look inside",
+          "properties": {
+            "axis": { "type": "string", "enum": ["x", "y", "z"], "description": "The axis that the cut is across" },
+            "at": { "type": "number", "description": "Where to cut, in millimeters. The default is the middle." },
+            "keep": { "type": "string", "enum": ["lower", "upper"], "description": "Which half stays: the one with the smaller or the larger numbers. The default is the one whose cut can be seen from the usual side." }
+          },
+          "required": ["axis"],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "annotations": { "readOnlyHint": true, "openWorldHint": false }
+  }
+]

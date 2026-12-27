@@ -1,0 +1,12 @@
+[package]
+name = "regress"
+description = "Runs the original OpenSCAD regression suite against this port"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+cygnus-core = { path = "../cygnus-core" }
+png = "0.17"
+zip = { version = "2", default-features = false, features = ["deflate"] }

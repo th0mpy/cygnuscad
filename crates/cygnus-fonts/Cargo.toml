@@ -1,0 +1,11 @@
+[package]
+name = "cygnus-fonts"
+description = "Finds fonts, lays out text and reads glyph outlines for OpenSCAD"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+harfrust = "0.16.2"
+memmap2 = "0.9.12"
+read-fonts = "0.47"

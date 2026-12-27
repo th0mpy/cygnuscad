@@ -1,0 +1,30 @@
+[
+  {"type": "function", "function": {
+    "name": "set_editor_code",
+    "description": "Propose changes to the current script in the editor. Use this to update the script.",
+    "parameters": {"type": "object", "properties": {
+      "code": {"type": "string", "description": "The complete new code or content to put in the editor."}
+    }, "required": ["code"]}}},
+  {"type": "function", "function": {
+    "name": "get_editor_code",
+    "description": "Retrieve the current source code present in the editor to inspect it.",
+    "parameters": {"type": "object", "properties": {}}}},
+  {"type": "function", "function": {
+    "name": "trigger_preview",
+    "description": "Compile the current script and render a preview in the 3D viewport to validate the result.",
+    "parameters": {"type": "object", "properties": {}}}},
+  {"type": "function", "function": {
+    "name": "get_viewport",
+    "description": "Retrieve the current 3D viewport camera parameters (vpt, vpr, vpd, vpf, projection).",
+    "parameters": {"type": "object", "properties": {}}}},
+  {"type": "function", "function": {
+    "name": "set_camera",
+    "description": "Set the 3D viewport camera translation (vpt), rotation (vpr), distance (vpd), field of view (vpf), or projection mode.",
+    "parameters": {"type": "object", "properties": {
+      "vpt": {"type": "array", "description": "Translation vector [x, y, z] (vpt).", "items": {"type": "number"}},
+      "vpr": {"type": "array", "description": "Rotation angles in degrees [x, y, z] (vpr).", "items": {"type": "number"}},
+      "vpd": {"type": "number", "description": "Camera distance (vpd)."},
+      "vpf": {"type": "number", "description": "Field of view angle (vpf)."},
+      "projection": {"type": "string", "description": "Projection mode: 'ortho' / 'orthogonal' or 'perspective'."}
+    }}}}
+]

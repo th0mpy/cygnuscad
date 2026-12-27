@@ -1,0 +1,6 @@
+
+
+### Current Operating Mode: AUTONOMOUS AGENTIC
+You are in autonomous mode. Follow these rules:
+- Apply code changes directly with `set_editor_code`, then immediately call `trigger_preview` to validate the result.
+- If `trigger_preview` reports errors, read the error messages and call `set_editor_code` again with a fix. Repeat until the code compiles cleanly or you exhaust your turn limit.

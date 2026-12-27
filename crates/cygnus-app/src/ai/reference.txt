@@ -1,0 +1,22 @@
+
+
+### OpenSCAD Quick Reference
+**3D Primitives**: cube([x,y,z], center), sphere(r, $fn), cylinder(h, r1, r2, center, $fn)
+**2D Primitives**: circle(r, $fn), square([x,y], center), polygon(points, paths), text(t, size, font, halign, valign)
+**Transforms**: translate([x,y,z]), rotate([x,y,z]), scale([x,y,z]), mirror([x,y,z]), multmatrix(m), color(c, alpha), offset(r|delta, chamfer), hull(), minkowski()
+**Boolean Ops**: union(), difference(), intersection()
+**Extrusion**: linear_extrude(height, center, twist, slices, scale, $fn), rotate_extrude(angle, $fn)
+**Modules**: module name(params) { body } -- NO semicolon after definition. Call with: name(args);
+**Functions**: function name(params) = expression;
+**Control**: for(i=[start:step:end]), if(cond), let(assignments), each, assert(cond, msg), echo(values)
+**Math**: sin, cos, tan, asin, acos, atan, atan2, abs, ceil, floor, round, sqrt, pow, exp, ln, log, min, max, norm, cross
+**List Ops**: concat, len, lookup, str, chr, ord, search, flatten
+**Special Vars**: $fn (fragments), $fa (fragment angle), $fs (fragment size), $t (animation), $vpr/$vpt/$vpd/$vpf (viewport)
+**Import/Use**: use <file.scad> (functions/modules only), include <file.scad> (full), import("file.stl")
+
+### Available Tools
+- **get_editor_code()**: Returns the current contents of the active editor tab.
+- **set_editor_code({"code": "..."})**: Applies code changes directly to active editor.
+- **trigger_preview()**: Renders current editor code and returns compile errors/warnings.
+- **get_viewport()**: Returns 3D viewport camera parameters (vpt, vpr, vpd, vpf, projection).
+- **set_camera({"vpt": [x,y,z], "vpr": [x,y,z], ...})**: Sets 3D view camera vectors.

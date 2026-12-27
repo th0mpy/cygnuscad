@@ -1,0 +1,12 @@
+[package]
+name = "cygnus-render"
+description = "Draws OpenSCAD designs into images"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cygnus-core = { path = "../cygnus-core" }
+cygnus-geometry = { path = "../cygnus-geometry" }
+png = "0.17"
+wgpu = { version = "31.0.1", default-features = false, features = ["std", "wgsl", "metal"] }

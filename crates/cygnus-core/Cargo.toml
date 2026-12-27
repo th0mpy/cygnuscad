@@ -1,0 +1,11 @@
+[package]
+name = "cygnus-core"
+description = "OpenSCAD language core: lexer, parser, evaluator and CSG node tree"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+cygnus-fonts = { path = "../cygnus-fonts" }
+unicode-normalization = "0.1"
+unicode-script = "0.5"
