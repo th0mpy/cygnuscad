@@ -1,5 +1,7 @@
 #!/bin/sh
 # Builds target/Cygnus CAD.app, with everything it needs inside.
+# With --universal it builds target/universal/Cygnus CAD.app, which also runs on Intel Macs.
+# That needs: rustup target add aarch64-apple-darwin x86_64-apple-darwin
 set -e
 cd "$(dirname "$0")"
 cargo build --release -p cygnus-app -p cygnus-cli
@@ -7,11 +9,26 @@ cargo build --release -p cygnus-app -p cygnus-cli
 # What the program is called. The same as NAME in crates/cygnus-app/src/about.rs.
 name="Cygnus CAD"
 app=target/$name.app
+other=
+if [ "$1" = --universal ]; then
+  app=target/universal/$name.app
+  other=x86_64-apple-darwin
+  [ "$(uname -m)" = arm64 ] || other=aarch64-apple-darwin
+  cargo build --release --target $other -p cygnus-app -p cygnus-cli
+fi
 version=$(./target/release/cygnus --version 2>&1 | sed 's/.*version //')
 rm -rf "$app"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
-cp target/release/cygnus-app "$app/Contents/MacOS/$name"
-cp target/release/cygnus "$app/Contents/MacOS/cygnus-cli"
+# Copies a program into the app, for both kinds of Mac if asked to.
+program() {
+  if [ -n "$other" ]; then
+    lipo -create "target/release/$1" "target/$other/release/$1" -output "$app/Contents/MacOS/$2"
+  else
+    cp "target/release/$1" "$app/Contents/MacOS/$2"
+  fi
+}
+program cygnus-app "$name"
+program cygnus cygnus-cli
 strip "$app/Contents/MacOS/$name" "$app/Contents/MacOS/cygnus-cli"
 cp -R fonts examples templates locale color-schemes resources/* "$app/Contents/Resources/"
 cp resources/icons/cygnus.icns "$app/Contents/Resources/"

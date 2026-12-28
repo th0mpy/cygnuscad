@@ -482,7 +482,10 @@ impl CodeView {
         this.setGrammarCheckingEnabled(false);
         this.setAutomaticTextCompletionEnabled(false);
         this.setSmartInsertDeleteEnabled(false);
-        this.setInlinePredictionType(NSTextInputTraitType::No);
+        // Since macOS 14
+        if this.respondsToSelector(objc2::sel!(setInlinePredictionType:)) {
+            this.setInlinePredictionType(NSTextInputTraitType::No);
+        }
         this.setMinSize(NSSize::ZERO);
         this.setMaxSize(NSSize::new(1e7, 1e7));
         this.setVerticallyResizable(true);
